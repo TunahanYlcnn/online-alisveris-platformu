@@ -1,0 +1,113 @@
+:root {
+    --ns-primary: #1f5eff;
+    --ns-secondary: #00a1ff;
+    --ns-accent: #ff7a18;
+    --ns-dark: #0f172a;
+    --ns-muted: #64748b;
+    --ns-bg: #f8fafc;
+    --ns-card: #ffffff;
+    --ns-success: #16a34a;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: radial-gradient(circle at 85% 15%, #dbeafe 0%, transparent 40%),
+                radial-gradient(circle at 10% 10%, #e0f2fe 0%, transparent 35%),
+                var(--ns-bg);
+    color: var(--ns-dark);
+}
+
+.navbar{
+    background-color: rgba(255, 255, 255, 0.88);
+    border-bottom: 1px solid #e2e8f0;
+    backdrop-filter: blur(8px);
+}
+
+.brand-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    text-decoration: none;
+    color: var(--ns-dark);
+    font-size: 1.25rem;
+}
+
+.brand-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--ns-primary), var(--ns-secondary));
+    box-shadow: 0 0 0 4px rgba(31, 94, 255, 0.15);
+}
+
+/* Özel Tasarım Sınıfları */
+.hero-gradient {
+    background: linear-gradient(135deg, var(--ns-primary), var(--ns-secondary));
+}
+
+.card-custom {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-custom:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.product-img-wrapper {
+    height: 220px;
+    overflow: hidden;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    background-color: #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-img-wrapper img {
+    max-height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.text-muted-custom {
+    color: var(--ns-muted);
+    font-size: 0.875rem;
+}
+
+.nav-pills-custom .nav-link {
+    color: var(--ns-muted);
+    border-radius: 50rem;
+    padding: 0.5rem 1.25rem;
+    margin-left: 0.5rem;
+    border: 1px solid transparent;
+    background-color: white;
+}
+
+.nav-pills-custom .nav-link.active {
+    background-color: var(--ns-bg);
+    color: var(--ns-primary);
+    border-color: #e2e8f0;
+    font-weight: 500;
+}
+
+.star-rating i {
+    color: #fbbf24;
+    font-size: 0.85rem;
+}
+
+.promo-bg {
+    background-color: #fff7ed;
+    border-radius: 1rem;
+}
+
+.footer-bg {
+    background-color: var(--ns-dark);
+    color: white;
+}
